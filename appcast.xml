@@ -5,6 +5,17 @@
     <language>en</language>
     <!-- scripts/release.sh adds each release below this line, newest first. -->
     <item>
+      <title>Version 1.11.0</title>
+      <pubDate>Sun, 06 Dec 2026 15:27:14 +0000</pubDate>
+      <sparkle:version>117</sparkle:version>
+      <sparkle:shortVersionString>1.11.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Remove several Folders items and Claude parts at once (#80)</li>
+<li>Build only the rows on screen when switching screens (#79)</li>
+<li>Remove several kept items anyway from one sheet (#78)</li></ul>]]></description>
+      <enclosure url="https://github.com/bingcheng45/clearing-mac-releases/releases/download/v1.11.0/Clearing-1.11.0.zip" type="application/octet-stream" sparkle:edSignature="drmavTkICpd/uYyWhtyGYMbWlvbvzQV0baHiK+SIjCX2yZpIZYxvAchUFAP93rt8racW/6UVobpBPjO3ezi9Dw==" length="5917726"/>
+    </item>
+    <item>
       <title>Version 1.10.0</title>
       <pubDate>Mon, 30 Nov 2026 18:08:44 +0000</pubDate>
       <sparkle:version>114</sparkle:version>
